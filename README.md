@@ -75,3 +75,7 @@ The `docs` folder holds the database design:
 ## Notes
 
 About the commit dates: I began this project in October 2026 and restarted it in a clean repository on November 9 after reducing the scope. Work carried over from the first version is dated approximately when I originally did it.
+
+## AI Use
+
+How AI was used: I wrote the schema, queries, store workflows, menus, and their tests with guidance from Claude. Claude drafted the design documents and wrote the triggers, views, sample data, and money helpers, which I reviewed.
