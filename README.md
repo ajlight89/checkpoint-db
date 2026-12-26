@@ -71,3 +71,7 @@ The `docs` folder holds the database design:
 - `src/checkpoint/money.py` keeps amounts in whole cents and works out the member discount.
 - `src/checkpoint/cli.py` is the menu for each role.
 - `tests/` holds the automated tests.
+
+## Notes
+
+About the commit dates: I began this project in October 2026 and restarted it in a clean repository on November 9 after reducing the scope. Work carried over from the first version is dated approximately when I originally did it.
